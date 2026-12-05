@@ -21,7 +21,7 @@ preferred-citation:
   type: article
   title: "A Taxonomy of Epistemic Failure Modes in Large Language Models"
   authors:
-    - family-names: "Bosch Rodriguez"
+    - family-names: "Bosch"
       given-names: "Rolando"
       orcid: "https://orcid.org/0009-0005-4896-1112"
       affiliation: "Hermes Labs"
