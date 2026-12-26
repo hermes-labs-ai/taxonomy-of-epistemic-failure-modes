@@ -16,13 +16,21 @@ This paper organizes seven observed classes of epistemic failure in language mod
 - Publication date: 2026-03-15
 - License: CC BY 4.0
 - Canonical HTML edition: https://hermes-labs.ai/research/taxonomy-of-epistemic-failure-modes
-- Hosted PDF: https://hermes-labs.ai/papers/taxonomy-epistemic-failure-modes.pdf
+- Archived Zenodo PDF: https://raw.githubusercontent.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes/d8400c67485ed2096e3358ab21ea023435a84781/taxonomy-epistemic-failure-modes.pdf
+- Reading PDF: https://hermes-labs.ai/papers/taxonomy-epistemic-failure-modes.pdf
 - Publication index entry: https://github.com/hermes-labs-ai/hermes-publications/tree/main/papers/epistemic-failure-taxonomy
 - Repository: https://github.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes
 
+## Teaching exercise
+
+Count 12 selected registry entries and 115 reported interactions on PDF pages 12–15. Restricting the selection to one entry per mode changes the share labeled Performative Hedging from 3/12 to 1/7. Neither fraction measures failure prevalence.
+
+- Notebook: https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/taxonomy.ipynb
+- Colab (Runtime → Run all): https://colab.research.google.com/github/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/taxonomy.ipynb
+
 ## Evidence boundary
 
-The published PDF is authoritative. The author retains supporting corpus materials; the materials are not represented here as a complete raw corpus or an independently reproducible package. Running verify.py checks package integrity, citation identity, and published PDF bytes; it does not verify the reported 1,461-experiment corpus or establish independent replication.
+The archived Zenodo PDF is authoritative. The full corpus of 1,461 reported experiments remains with the author. Running python3 verify.py checks archive integrity, citation identity and published PDF bytes. The notebook audits selected entries without model calls or trial-level outcome labels.
 
 Not peer reviewed. Deposited on Zenodo, which assigns a DOI without refereeing.
 
@@ -33,6 +41,6 @@ line, or the unrelated `hermes-agent` project.
 
 ## Citation
 
-See CITATION.cff and CITATION.bib in this repository, or:
+Cite the archived version using CITATION.bib or the preferred citation in CITATION.cff.
 
-Bosch, R. (2026). A Taxonomy of Epistemic Failure Modes in Large Language Models. Zenodo. https://doi.org/10.5281/zenodo.19042468
+Bosch, R. (2026). A Taxonomy of Epistemic Failure Modes in Large Language Models. Zenodo. https://doi.org/10.5281/zenodo.19042469

@@ -44,6 +44,14 @@
     "@type": "MediaObject",
     "encodingFormat": "application/pdf",
     "name": "taxonomy-epistemic-failure-modes.pdf",
-    "sha256": "816e27b1748f4b3dd9243fc45a942d8c3c29eb525a88f7efad9398f7e77f6dc8"
+    "sha256": "816e27b1748f4b3dd9243fc45a942d8c3c29eb525a88f7efad9398f7e77f6dc8",
+    "contentUrl": "https://raw.githubusercontent.com/hermes-labs-ai/taxonomy-of-epistemic-failure-modes/d8400c67485ed2096e3358ab21ea023435a84781/taxonomy-epistemic-failure-modes.pdf"
+  },
+  "url": "https://hermes-labs.ai/research/taxonomy-of-epistemic-failure-modes",
+  "subjectOf": {
+    "@type": "LearningResource",
+    "name": "What does a selected appendix tell you?",
+    "url": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/taxonomy.ipynb",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
   }
 }
